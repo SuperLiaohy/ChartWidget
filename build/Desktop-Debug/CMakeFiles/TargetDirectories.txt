@@ -1,0 +1,5 @@
+/home/liaohy/User/Code/QtCreator/ChartPlugin/ChartWidget/build/Desktop-Debug/CMakeFiles/ChartWidget.dir
+/home/liaohy/User/Code/QtCreator/ChartPlugin/ChartWidget/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/liaohy/User/Code/QtCreator/ChartPlugin/ChartWidget/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/liaohy/User/Code/QtCreator/ChartPlugin/ChartWidget/build/Desktop-Debug/CMakeFiles/ChartWidget_autogen_timestamp_deps.dir
+/home/liaohy/User/Code/QtCreator/ChartPlugin/ChartWidget/build/Desktop-Debug/CMakeFiles/ChartWidget_autogen.dir
