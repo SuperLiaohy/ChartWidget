@@ -155,11 +155,16 @@ void ChartWidget::wheelEvent(QWheelEvent *event) {
 //     auto x = (point.x());
 //     auto error = (axisX->max()-axisX->min())*0.005;
 //     // if (error < 1) error = 1;
+//     for (int index = 0; index < points_list.size(); ++index) {
+//         if (fabs(points_list.x() - x) < error) {
+
+//         }
+//     }
 //     for (const auto& item : points_list) {
 //         if (fabs(item.x() - x) < error) {
 //             QToolTip::showText(QCursor::pos(), QString("(%1,%2)").arg(item.x()).arg(item.y()));
-//             tipSeries->replace({item});
-//             updateGuideSeries();
+//             // tipSeries->replace({item});
+//             // updateGuideSeries();
 //             break;
 //         }
 //     }

@@ -17,6 +17,7 @@ protected:
     void mouseMoveEvent(QMouseEvent *event);
     void mouseReleaseEvent(QMouseEvent *event);
     void mouseDoubleClickEvent(QMouseEvent *event);
+    void mouseClickEvent(QMouseEvent *event);
     void wheelEvent(QWheelEvent *event);
 
 signals:
@@ -30,8 +31,15 @@ public:
     void loadDefaultRange();
     float xRange();
     float yRange();
+
     void changeDefaultX(float min, float max);
     void changeDefaultY(float min, float max);
+
+    double x_min() {return xMin;};
+    double x_max() {return xMax;};
+    double y_min() {return yMin;};
+    double y_max() {return yMax;};
+
 private:
     // QScatterSeries* tipSeries = nullptr;
     // QSplineSeries* xGuideSeries = nullptr;    //鼠标悬浮位置点的x轴辅助线
@@ -43,11 +51,11 @@ private:
     QPoint lastPoint;
     QGraphicsSimpleTextItem* curPosItem = nullptr;
     QGraphicsSimpleTextItem* linePosItem = nullptr;
+
     qreal xMin;
     qreal xMax;
     qreal yMin;
     qreal yMax;
-
 
     QVector<int> getAxisRanges();
     void saveAxisRange();
